@@ -1,2 +1,0 @@
-# dijimmy.art
-dijimmy.art
